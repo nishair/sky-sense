@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+
+# Build output (will be copied from builder stage)
+dist/
+
+# Development files
+src/
+*.test.ts
+jest.config.js
+.eslintrc.js
+tsconfig.json
+
+# Environment and config
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+
+# Database files
+data/
+*.db
+*.sqlite
+
+# Version control
+.git/
+.gitignore
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Coverage reports
+coverage/
+
+# Temporary files
+temp/
+tmp/
+
+# Documentation
+README.md
+docs/
+
+# CI/CD
+.github/
